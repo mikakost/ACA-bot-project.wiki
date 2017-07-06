@@ -5,5 +5,7 @@
 > pip install django
 3. Start new project an run it
 > django-admin.py startproject project_name
+
 > cd project name
+
 > python manage.py runserver
