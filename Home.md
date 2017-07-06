@@ -9,3 +9,6 @@
 > cd project name
 
 > python manage.py runserver
+
+Note, that if you have non-applied migration, your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions. To apply them run
+> python manage.py migrate
